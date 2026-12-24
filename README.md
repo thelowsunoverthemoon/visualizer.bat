@@ -1,5 +1,5 @@
 # visualizer.bat
-Music Visualizer in Batch, taking advantage of all the new escape sequences in Windows Terminal. No Conhost, unfortunately.
+Music Visualizer in pure Batch (and tiny bit of Jscript), taking advantage of all the new escape sequences in Windows Terminal. No Conhost, unfortunately.
 
 <img src="music.gif" >
 
