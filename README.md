@@ -1,7 +1,7 @@
 # music_visual.bat
 Music Visualizer in Batch, taking advantage of all the new escape sequences in Windows Terminal. No Conhost, unfortunately.
 
-<img src="img/music.gif" >
+<img src="music.gif" >
 
 # Features
 panes
